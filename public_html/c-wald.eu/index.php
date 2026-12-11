@@ -233,7 +233,7 @@ $heroImage = 'https://lh3.googleusercontent.com/aida-public/AB6AXuAlX0v3EDzi63Z8
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="footer-wordmark">C-WALD</div>
-      <p>© 2026 C-Wald · Esther Mertens &amp; Johannes Brötz · Cultivating European Forest Resilience.</p>
+      <p><span lang="en">Made with love</span> in Waschbärcity – © 2026 <a href="https://broetzens.de/">Broetzens IT Cattles &amp; Cows</a></p>
     </div>
     <nav class="footer-links" aria-label="Legal">
       <a href="datenschutz.html">Privacy Policy</a>
