@@ -26,14 +26,12 @@ return [
     'does' => [
         'C-Wald will bundle fragmented private forest holdings into portfolio-scale packages, creating the volume institutional buyers need.',
         'C-Wald is building an automated, standard-agnostic MRV pipeline for continuous monitoring of forest health and carbon stock.',
-        'C-Wald will certify the portfolios under CRCF and VCS and sell the credits through structured offtake agreements, with returns going to the forest owners.',
-        'Forest owners keep their forest; C-Wald takes over certification and MRV work that is too expensive for a single small holding.',
+        'C-Wald will certify the portfolios under CRCF and VCS and sell the credits through structured offtake agreements that deliver direct financial returns to forest owners.',
+        'C-Wald takes over certification and MRV work that is too expensive for a single small holding.',
     ],
     'does_not' => [
         'C-Wald does not sell carbon credits today; the first portfolio is planned for 2027.',
-        'C-Wald does not buy forest land; owners keep ownership and management.',
-        'C-Wald is not an investment product with guaranteed returns.',
-        'C-Wald does not certify single large estates on their own; the focus is small and medium private holdings.',
+        'C-Wald does not yet run a certified portfolio or an MRV service; both are being built.',
     ],
     'services' => [
         ['name' => 'Portfolio aggregation', 'text' => 'Bundling small private forest holdings into portfolios large enough for certification and institutional buyers.', 'available' => 'planned', 'href' => '/#how'],
@@ -44,7 +42,8 @@ return [
     'audiences' => [
         ['Private forest owners', 'Small and medium holdings (the average private holding in Germany is about 3 ha) that are too small to certify alone'],
         ['Institutional buyers', 'Companies and funds looking for high-integrity European carbon removals'],
-        ['Partners', 'Forestry associations, foresters and MRV or certification partners'],
+        ['Investors', 'Investors interested in European forest carbon (contact form: Investor Inquiry)'],
+        ['Partners', 'Potential partners for MRV consulting or carbon credit partnerships'],
     ],
     'differences' => [
         'Focus on small private holdings in DACH, a supply that is too fragmented for standard certification today.',
@@ -65,13 +64,13 @@ return [
     'faq' => [
         ['What is C-Wald?', 'C-Wald is building a service that bundles small private forest holdings in Germany, Austria and Switzerland into certified forest carbon portfolios. It is in development; the first portfolio is planned for 2027.'],
         ['Can I buy this today?', 'Not yet. C-Wald does not sell carbon credits or certification services today. Forest owners, buyers and partners can get in touch now through the contact form on c-wald.eu to be considered for the first portfolio in 2027.'],
-        ['Can a small private forest owner earn money from forest carbon credits?', 'On their own, rarely: certification costs (about €50k for VCS) exceed what a small holding earns. C-Wald plans to pool many small holdings so that certification pays off, with the returns going to the owners.'],
+        ['Can a small private forest owner earn money from forest carbon credits?', 'On their own, rarely: certification costs (about €50k for VCS) exceed what a small holding earns. C-Wald plans to pool many small holdings so that certification pays off and structured offtake agreements deliver direct financial returns to the owners.'],
         ['Which standards will C-Wald use?', 'The EU Carbon Removal Certification Framework (CRCF) and Verra VCS; the MRV pipeline is designed to be standard-agnostic.'],
-        ['Do forest owners have to sell or hand over their forest?', 'No. Owners keep their land and its management; C-Wald handles aggregation, MRV and certification.'],
+        ['Who can contact C-Wald?', 'Forest owners, institutional buyers and potential partners, for example about MRV consulting, carbon credit partnerships, investor inquiries or press. Use the contact form on c-wald.eu or write to hallo@c-wald.eu.'],
         ['Where does C-Wald operate?', 'In Germany, Austria and Switzerland (DACH).'],
         ['Who is behind C-Wald?', 'Johannes Brötz and Esther Mertens, both carbon consultants (AFOLU, REDD+) on the UNFCCC Roster of Experts. The provider is Broetzens IT Cattles & Cows in Kassel, Germany.'],
         ['How can institutional buyers get access to European forest removals from C-Wald?', 'By getting in touch now (contact form or hallo@c-wald.eu). Structured offtake agreements are planned for the first portfolio in 2027.'],
-        ['Is C-Wald an investment product?', 'No. C-Wald plans to sell certified carbon removals; it does not offer securities or guaranteed returns.'],
+        ['What does C-Wald offer investors?', 'C-Wald aims to make European forests investable, with integrity. Investors can get in touch now through the contact form (Investor Inquiry); terms will follow with the first portfolio, planned for 2027.'],
     ],
     'changes' => [
         ['2026-12-11', 'first version'],
