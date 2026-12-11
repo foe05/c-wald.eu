@@ -53,6 +53,9 @@ ok($d['changes'][count($d['changes']) - 1] === ['2026-12-11', 'first version'], 
 $all = json_encode($d, JSON_UNESCAPED_UNICODE);
 ok(stripos($all, 'rostock') === false, 'no rostock');
 ok(stripos($all, 'ertragra') === false, 'no ertragra');
+foreach (['investment product', 'keep their', 'keep ownership', 'large estates', 'Forestry associations', 'buy forest land'] as $w) {
+    ok(stripos($all, $w) === false, 'no unbacked claim: ' . $w);
+}
 ok(strpos($all, '70 %') === false && strpos($all, '70%') === false, 'no 70 %');
 
 // HTML escaping
