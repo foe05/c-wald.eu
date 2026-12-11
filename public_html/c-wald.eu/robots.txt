@@ -1,0 +1,21 @@
+# Search engines and AI assistants are welcome. Facts about the offer: https://c-wald.eu/ai-info/
+User-agent: *
+Allow: /
+Disallow: /lib/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+Disallow: /lib/
+
+Sitemap: https://c-wald.eu/sitemap.xml

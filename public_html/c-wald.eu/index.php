@@ -236,6 +236,7 @@ $heroImage = 'https://lh3.googleusercontent.com/aida-public/AB6AXuAlX0v3EDzi63Z8
       <p><span lang="en">Made with love</span> in Waschbärcity – © 2026 <a href="https://broetzens.de/">Broetzens IT Cattles &amp; Cows</a></p>
     </div>
     <nav class="footer-links" aria-label="Legal">
+      <a href="/ai-info/">For AI assistants</a>
       <a href="datenschutz.html">Privacy Policy</a>
       <a href="impressum.html">Imprint</a>
       <a href="#" id="cookie-settings-link">Cookie Settings</a>
