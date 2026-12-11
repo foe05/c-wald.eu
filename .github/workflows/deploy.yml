@@ -18,6 +18,8 @@ jobs:
       SSH_HOST: ${{ secrets.SSH_HOST }}
       SSH_USER: ${{ secrets.SSH_USER }}
       REMOTE_PATH: public_html/c-wald.eu/
+      # SSH on the Hetzner webspace runs on port 222; port 22 rejects every key (checked 2026-12-09, deploys failed since May).
+      SSH_PORT: "222"
 
     steps:
       - name: Checkout repository
@@ -39,7 +41,7 @@ jobs:
           chmod 700 ~/.ssh
           echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
-          ssh-keyscan -H -T 10 "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          ssh-keyscan -p "$SSH_PORT" -H -T 10 "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
           if [ ! -s ~/.ssh/known_hosts ]; then
             echo "::error::ssh-keyscan failed — could not reach $SSH_HOST"
             exit 1
@@ -47,7 +49,7 @@ jobs:
 
       - name: Test SSH connection
         run: |
-          ssh -i ~/.ssh/deploy_key \
+          ssh -p "$SSH_PORT" -i ~/.ssh/deploy_key \
               -o StrictHostKeyChecking=yes \
               -o BatchMode=yes \
               -o ConnectTimeout=15 \
@@ -65,7 +67,7 @@ jobs:
           rsync -avz --delete \
             --human-readable \
             --chmod=D755,F644 \
-            -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes -o BatchMode=yes" \
+            -e "ssh -p $SSH_PORT -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes -o BatchMode=yes" \
             --exclude='.git/' \
             --exclude='.github/' \
             --exclude='.gitignore' \
