@@ -25,3 +25,9 @@
 
 # The Rostock 2026 waitlist page was retired on 2026-12-11: send old links to the start page.
 RedirectMatch 301 ^/rostock(/.*)?$ https://c-wald.eu/
+
+# /llms.txt for AI crawlers is generated from lib/ai-info.php (added 2026-12-11).
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^llms\.txt$ llms.php [L]
+</IfModule>
